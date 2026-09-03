@@ -1,0 +1,4 @@
+seed,best_epoch,epochs_completed,validation_macro_f1,checkpoint_path
+42,9,11,0.6566519854370041,outputs\baseline_lr_search\lr_2e-05_seed_42\best_model.pt
+123,5,7,0.6507657921587925,outputs\baseline_lr_search\lr_2e-05_seed_123\best_model.pt
+999,8,10,0.6500450509068882,outputs\baseline_lr_search\lr_2e-05_seed_999\best_model.pt

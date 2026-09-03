@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private RFCBench dataset
+data/raw/rfcbench/
+data/processed/RFCBench/
+RFCBench.zip
+
+# Large generated files
+notebooks/outputs/baseline/
+notebooks/outputs/baseline_lr_search/
+notebooks/outputs/emotion_aware_concat/
+notebooks/outputs/emotion_features/
+
+# Large RFCBench generated files
+notebooks/outputs/rfcbench/baseline/
+notebooks/outputs/rfcbench/baseline_lr_search/
+notebooks/outputs/rfcbench/emotion_aware_concat/
+notebooks/outputs/rfcbench/emotion_features/
+
+# Operating system
+.DS_Store
+Thumbs.db
